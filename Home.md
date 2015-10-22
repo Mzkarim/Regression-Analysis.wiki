@@ -7,14 +7,12 @@ Welcome to the Regression-Analysis wiki!
 
 ###Part One- Simple Regression Model
 
-    * Choose a dependent variable (Y) and an independent variable (X) 
-      from the “Cars” dataset.
-    * Explain about the relationship between X and Y in form of equation
-      by using SAS software
-    * Plot the regression line
-    * Interpret the R-squared
+* Choose a dependent variable (Y) and an independent variable (X)from the “Cars” dataset.
+* Explain about the relationship between X and Y in form of equation by using SAS software
+* Plot the regression line
+* Interpret the R-squared
 
-### ****Part Two- Multiple Regression Model
+###Part Two- Multiple Regression Model
 
     * Choose a number of independent variables (not more than 5) and a dependent 
       variable from the dataset. These independent variables will be used to predict

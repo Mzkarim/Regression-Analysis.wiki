@@ -103,6 +103,7 @@ R-squared of .4032 of “Cars” dataset means that there is a positive relation
 Correlation (co-relation) refers to the degree of relationship (or dependency) between two variables. Linear correlation refers to straight-line relationships between two variables. A correlation can range between -1 (perfect negative relationship) and +1 (perfect positive relationship), with 0 indicating no straight-line relationship.
 
 * As part of doing a multiple regression analysis you might be interested in seeing the correlations among the variables in the regression model.  I have done this with proc corr as shown below.
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/16.PNG?raw=true)
 
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/17.PNG?raw=true)

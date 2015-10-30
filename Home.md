@@ -41,6 +41,7 @@ For our assignment we consider a dataset named "cars" . To work with this datase
 3. Plot the regression line : 
 * To plot the regression line we use the following equation : 
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/7.PNG?raw=true)
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/8.PNG?raw=true)
 
 4. Interpret the R-Squared :
@@ -103,6 +104,7 @@ Correlation (co-relation) refers to the degree of relationship (or dependency) b
 
 * As part of doing a multiple regression analysis you might be interested in seeing the correlations among the variables in the regression model.  I have done this with proc corr as shown below.
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/16.PNG?raw=true)
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/17.PNG?raw=true)
 
 Here, it depicts, from ANOVA table, that the strongest correlation with Cylinders is EngineSize with a correlation in excess of 0.9. The variables Horsepower- Cylinders and Weight- EngineSize are also strongly correlated in excess of 0.8. All three of these correlations are positive, meaning that as the value of one variable goes up, the value of the other variable tends to go up. Knowing that these variables are strongly associated with “MSRP”, we might predict that they would be statistically significant predictor variables in the regression model. 

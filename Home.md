@@ -25,14 +25,16 @@ For our assignment we consider a dataset named "cars" . To work with this datase
 * Dependent variable (Y) “MSRP” and independent variable(X) “Cylinders” are selected from “Cars” dataset.
 
 2. Explain about the relationship between X and Y in form of equation by using SAS software
-* In the relationship between dependent variable "MSRP" (Y) and independent variable "Cylinders" (X) we  find that the result holds two( 2) missing values. So we use the following equation to remove these missing values
+* In the relationship between dependent variable "MSRP" (Y) and independent variable "Cylinders" (X) we  find that the result holds two( 2) missing values. So we use the following equation to remove these missing values.
  
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/2.PNG?raw=true)
 
 * Now we find the relationship between X and Y in form of equation:
 
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/3.PNG?raw=true)
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/4.PNG?raw=true)
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/5.PNG?raw=true)
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/6.PNG?raw=true)
 
@@ -76,6 +78,7 @@ R-squared of .4032 of “Cars” dataset means that there is a positive relation
 * Here, 1(One)Dependent variable “MSRP” and 6(Six) independent variables- “Engine Size(L)”, “Cylinders”, Horsepower, “Weight(LBS)”, “Wheelbase(IN)”, “Length(IN)” are  selected from “Cars” dataset.
 
 * Cleaning and replacing with mean value, in the “Cylinders” variable before running Regression procedure as there were some missing values in variable, by using following procedures:
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/9.PNG?raw=true)
 
 2. Find the relationship between the variables using multiple regression modeling and SAS
@@ -87,6 +90,7 @@ R-squared of .4032 of “Cars” dataset means that there is a positive relation
 * The interaction term (Length) is not significant (t=0.65,p =0.5142) as because absolute t value of 0.65 is less than 1.96, p<0.05.So, it means nothing as becomes equal to zero. Hence, this term should be removed and the model refitted, as shown in the following statements using below procedure:
 
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/12.PNG?raw=true)
+
 ![](https://github.com/Mzkarim/Regression-Output/blob/master/13.PNG?raw=true)
 
 * After removing Length variable, the overall   statistic is still significant ( =227.98,  <0.0001). The intercept and the coefficients associated with size and type are significantly different from zero. Notice that the   changed marginally with the omission of the interaction term which is insignificant.
